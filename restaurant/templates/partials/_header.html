@@ -1,8 +1,10 @@
 {% load static %}
 <header>
-  <img src="{% static 'img/logo.png' %}" />
+  <a href="{% url 'home' %}">
+    <img src="{% static 'img/logo.png' %}" alt="Little Lemon logo" />
+  </a>
 </header>
-<nav>
+<nav aria-label="Main navigation">
   <ul>
     <li><a href="{% url 'home' %}">Home</a></li>
     <li><a href="{% url 'about' %}">About</a></li>
